@@ -14,7 +14,7 @@ Building intelligent AI systems, production-grade RAG pipelines, and real-world 
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me...
 
 I'm a **Computer Science Engineering student** passionate about building intelligent systems using **Artificial Intelligence, Machine Learning, and Generative AI**.
 
